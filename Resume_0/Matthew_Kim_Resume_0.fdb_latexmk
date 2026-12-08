@@ -1,6 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1793384478.13921 "Matthew_Kim_Resume_0.tex" "Matthew_Kim_Resume_0.pdf" "Matthew_Kim_Resume_0" 1793384478.36444 0
+["pdflatex"] 1796753117.58022 "Matthew_Kim_Resume_0.tex" "Matthew_Kim_Resume_0.pdf" "Matthew_Kim_Resume_0" 1796753118.14683 0
+  "/usr/share/texlive/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm0900.tfm" 1136768653 1536 c4f439db76ef96a9c53bc437f35ffe20 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1136768653 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx9.tfm" 1136768653 1328 5442e22a7072966dbaf88ca900acf3f0 ""
@@ -31,6 +33,7 @@
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb" 1248133631 32442 c975af247b6702f7ca0c299af3616b80 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb" 1248133631 36310 f5ddc6715cc60deb16d9db5ded6a9391 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb" 1248133631 29078 718ea4567ceff944262b0f5b0800e1d9 ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb" 1215737283 149037 995a6f1e12c1d647b99b1cf55db78699 ""
   "/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1777593600 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf" 1496785618 7008 9ff5fdcc865b01beca2b0fe4a46231d4 ""
   "/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty" 1776289991 147019 9d03eb9cccaf90a7f833d5d46175f0c3 ""
@@ -82,11 +85,11 @@
   "/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty" 1777334400 7532 f4ccdd43fe3dcc1fb2fb9431b10aa336 ""
   "/usr/share/texlive/texmf-dist/tex/latex/url/url.sty" 1388531844 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1777593600 43785 66587115382950aca692b5f6e3c2fb74 ""
-  "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1791837070 1853402 10f8035735773f094ff2a1171028eebd ""
-  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1791837024 3336097 4007d9a29109ffb1a0745acddc8f4da5 ""
-  "Matthew_Kim_Resume_0.aux" 1793384478.33039 711 d776b8cadf0903cda9f4356d8076bd81 "pdflatex"
-  "Matthew_Kim_Resume_0.out" 1793384478.33039 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
-  "Matthew_Kim_Resume_0.tex" 1793384477.86206 9273 5ed237e03207bd0de75a537b4d47ac5e ""
+  "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1788888081 474090 204df353ec97dd3049bb115b7d47de11 ""
+  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1788888043 3336106 554445fd01d0e35e56b2b01388c3fd90 ""
+  "Matthew_Kim_Resume_0.aux" 1796753118.06573 711 d776b8cadf0903cda9f4356d8076bd81 "pdflatex"
+  "Matthew_Kim_Resume_0.out" 1796753118.06773 390 8178769a591dae54593be5dc5893bd68 "pdflatex"
+  "Matthew_Kim_Resume_0.tex" 1796753117.42431 9299 dec86f73a3bb3e3ecd18998ed4a6e48b ""
   (generated)
   "Matthew_Kim_Resume_0.aux"
   "Matthew_Kim_Resume_0.log"
